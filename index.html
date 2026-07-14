@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Tic Tac Toe</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            <i class="fas fa-gamepad"></i>
+            Tic Tac Toe
+        </h1>
+
+        <p class="subtitle">
+            A classic game for two players
+        </p>
+
+        <div class="game-card">
+
+            <div id="status" class="status">
+                Current Turn : X
+            </div>
+
+            <div class="board">
+
+                <button class="cell" data-index="0"></button>
+                <button class="cell" data-index="1"></button>
+                <button class="cell" data-index="2"></button>
+
+                <button class="cell" data-index="3"></button>
+                <button class="cell" data-index="4"></button>
+                <button class="cell" data-index="5"></button>
+
+                <button class="cell" data-index="6"></button>
+                <button class="cell" data-index="7"></button>
+                <button class="cell" data-index="8"></button>
+
+            </div>
+
+            <button id="restart" class="restart">
+                <i class="fas fa-rotate-right"></i>
+                Restart Game
+            </button>
+
+        </div>
+
+        <div class="stats">
+
+            <div class="box">
+                <i class="fas fa-gamepad"></i>
+                <h2 id="games">0</h2>
+                <p>Games Played</p>
+            </div>
+
+            <div class="box">
+                <i class="fas fa-trophy"></i>
+                <h2 id="xwins">0</h2>
+                <p>X Wins</p>
+            </div>
+
+            <div class="box">
+                <i class="far fa-circle"></i>
+                <h2 id="owins">0</h2>
+                <p>O Wins</p>
+            </div>
+
+        </div>
+
+        <footer>
+            Made with  by Siddhartha | Tic Tac Toe
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
